@@ -6,7 +6,6 @@ This page provides instructions on how to install and test the *acedit* for deve
 ### Install Eclipse with the necessary plug-ins
 
 The [Eclipse Distribution with Epsilon](http://www.eclipse.org/epsilon/download/) is recommended, which contains all the prerequisites for the *acedit*.
-----
 
 ### Install the Assurance Case Argument Editor
 
@@ -14,10 +13,10 @@ The next step is to download the acedit projects into your eclipse workspace. Th
  * Clone this repository in the a folder in your local machine: 
  `git clone https://github.com/arapost/acedit.git`
  * In Eclipse:
-* *   File -> import -> project from Git
-* *   Clone uri
-* *   In URI field add the repository uri: https://github.com/arapost/acedit.git
-* *   press Next till the end of the wizard
+    *   File -> import -> project from Git
+    **   Clone uri
+**   In URI field add the repository uri: https://github.com/arapost/acedit.git
+**   press Next till the end of the wizard
 
 ## Test the tool
 
