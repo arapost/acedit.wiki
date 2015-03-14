@@ -7,7 +7,7 @@ This section presents the Model-to-Model transformation of **acedit**. First the
 
 The transformation tool is an independent tool, since is not integrated directly to the editors. However it uses as input the GSN model which derives from the model view to construct an ARM model which results to the creation of an ARM model and diagram view. The figure below presents an activity diagram which presents the interaction between the users and the different components of the system at runtime in order to perform the transformation.
 
-![http://acedit.googlecode.com/svn/acedit%20images/activity%20diagram%20transformation.jpg](http://acedit.googlecode.com/svn/acedit%20images/activity%20diagram%20transformation.jpg)
+![activity diagram transformation](https://github.com/arapost/acedit/blob/master/images/activity%20diagram%20transformation.jpg)
 
 The user selects a created GSN diagram or GSN model from the project explorer in which the project, that contains the views, is located. After that the user selects the transformation action for the selected element. This action triggers the transformation tool to perform the transformation. The transformation tool requests the user-created GSN model in order to use it as input for the transformation. The GSN editor subsystem sends the requested GSN model in which the transformation tool will perform the transformation based on the GSN and ARM metamodels. The transformation tool generates an equivalent ARM model and results an ARM model and diagram view. The user is now able to see and manipulate the generated ARM editor.
 
@@ -280,10 +280,10 @@ The transformation integrates with the tool by extending the eclipse plug-in org
 ```
 As a result at runtime, the user can create a GSN diagram and press right click on the created GSN file. A popup menu will be displayed with the option GSN2ARM. When the user selects the transformation, the transformation will be performed and a new ARM diagram and model file will be created in the same folder. The figure below shows the transformation procedure:
 
-![http://acedit.googlecode.com/svn/acedit%20images/transformation%20plugin.png](http://acedit.googlecode.com/svn/acedit%20images/transformation%20plugin.png)
+![transformation plugin](https://github.com/arapost/acedit/blob/master/images/transformation%20plugin.png)
 
 # Add your own rules #
 
 It's very easy to add your own rules or modify the existing rules. What you have to do is to find the ETL file and modify it. Then you execute the code again and the modifications have to be applied.
   * The ETL code can be found in: GSN.transformation/src/gsn/transformation/core/GSN2ARM.
-  * To execute the code follow the instruction in ToolInstructionsDeveloper
+  * To execute the code follow the instruction in [Tool instruction Developer](https://github.com/arapost/acedit/wiki/Tool-instructions-Developer)
