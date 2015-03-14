@@ -1,4 +1,4 @@
-# Summary Instructions for developers on how to install acedit
+## Summary Instructions for developers on how to install acedit
 This page provides instructions on how to install and test the *acedit* for developers.
 
 ## Installation 
