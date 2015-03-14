@@ -8,7 +8,7 @@ This section presents the Model validation of **acedit**. First the functionalit
 
 The validation tool is integrated with the GSN editor. Thus, when the validation plug-in perform the model validation, the GSN editor is corresponding to its actions. As a result the validation actions notify the controller which is responsible for the GSN views, which in turn manipulates the views.The following figure shows how the validation works at runtime and integrates with the GSN editor:
 
-![http://acedit.googlecode.com/svn/acedit%20images/activity%20diagram%20validation.jpg](http://acedit.googlecode.com/svn/acedit%20images/activity%20diagram%20validation.jpg)
+![Activity diagram validation](https://github.com/arapost/acedit/blob/master/images/activity%20diagram%20validation.jpg)
 
 User selects the validation action for the created GSN diagram. The validation tool requests from the GSN editor the GSN model. The GSN editor sends the model to the validation tool which in turns performs the validation to the model and notifies the controller. The controller manipulates the GSN editor by displaying validation errors in the diagram elements and adding quick fixes suggestions to the diagram. Finally the user performs the quick fixes that wants and the fixes are displayed in the editor.
 
@@ -193,23 +193,23 @@ The validation integrates with the tool by adding extensions in the following ec
 
 At runtime the user can validate a created model by choosing Edit->Validate from the eclipse menu. The below figure shows an example of the result of validation in a diagram. The example refers to the constraint described in the previous section (correct module id).
 
-![http://acedit.googlecode.com/svn/acedit%20images/validation%20example.png](http://acedit.googlecode.com/svn/acedit%20images/validation%20example.png)
+![Validation example](https://github.com/arapost/acedit/blob/master/images/validation%20example.png)
 
 The node that is related with the failed constraint is displayed with a red circle that indicates the validation failure. When the user put the mouse over the red circle the validation message provided in the EVL constraint is displayed. In this example the module identifier wrong id does not exist. The generated error also appears in the Problems view as it can be shown in the below figure:
 
-![http://acedit.googlecode.com/svn/acedit%20images/problem%20tab%20show%20validation%20error.png](http://acedit.googlecode.com/svn/acedit%20images/problem%20tab%20show%20validation%20error.png)
+![Problem tab showing validation error](https://github.com/arapost/acedit/blob/master/images/problem%20tab%20show%20validation%20error.png)
 
 At this point the user can use the fix part of the constraint. User has to press right click on the error and to choose from the popup menu the option quick fix. A dialog appears in which the user can choose one of the available fixes for the validation error. The below figure shows this dialog:
 
-![http://acedit.googlecode.com/svn/acedit%20images/quick%20fix%20example.png](http://acedit.googlecode.com/svn/acedit%20images/quick%20fix%20example.png)
+![quick fix example](https://github.com/arapost/acedit/blob/master/images/quick%20fix%20example.png)
 
 When the user selects the recommended fix and press the finish button another dialog appears that prompts the user to choose one of the available modules. The below figure shows the dialog:
 
-![http://acedit.googlecode.com/svn/acedit%20images/quick%20fix%20recomendation.png](http://acedit.googlecode.com/svn/acedit%20images/quick%20fix%20recomendation.png)
+![quick fix recommendation ](https://github.com/arapost/acedit/blob/master/images/quick%20fix%20recomendation.png)
 
 Finally, the user can choose the argument module with identifier Arg1 and press the button OK. The result is presented in the below figure: the GSN element, on which the validation error was detected, is displayed without the error icon (red circle) and with modified module id. In addition the error was removed from the problems view.
 
-![http://acedit.googlecode.com/svn/acedit%20images/editor%20after%20validation%20correction.png](http://acedit.googlecode.com/svn/acedit%20images/editor%20after%20validation%20correction.png)
+![editor after validation correction](https://github.com/arapost/acedit/blob/master/images/editor%20after%20validation%20correction.png)
 
 # Add your own constrains #
 
