@@ -2,7 +2,7 @@
 
 This page presents the features of **acedit**
 
-# Key features #
+## Key features ##
 
   * Graphical editor for the GSN, based on the GSN standard
   * Graphical editor for the ARM, based on the ARM metamodel available by sysa.omg.org
