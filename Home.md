@@ -1,0 +1,1 @@
+This is an open source tool that  resulted from a postgraduate project. The tool has been developed as an Eclipse plug-in and it implements the GSN and OMG-ARM metamodels, including a transformation between the two. 
